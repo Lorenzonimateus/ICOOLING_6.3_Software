@@ -1,0 +1,37 @@
+# Default values of the start window (icooling.py). Choose the mould CAD in the
+# window (geometria/<mould>/...). Without circuit files the cooling circuits are
+# read from the CAD: channel walls in the water colours, the wall of each
+# inlet drilling next to the inlet opening in RGB (0, 0, 200). To give circuit
+# drawings instead, add core_iges and cavity_iges to [paths].
+
+[ansys]
+root = "C:/Program Files/ANSYS Inc/v252"
+
+# Python with ansys-fluent-core for the PyFluent analyses (optional; see codigo/pyansys/common.py)
+# [python]
+# fluent = ".venv_fluent/Scripts/python.exe"
+
+[paths]
+cad = ""
+materials = "geometria/materiais/Acos_Simoldes.xml"
+simulations = "simulacoes"
+results = "resultados"
+
+# Boundary conditions and process values; specific heats in J/(kg K).
+[window]
+water_temperature_c = 20.0
+flow_rate_l_min = 20.0
+injection_temperature_c = 230.0
+ejection_temperature_c = 50.0
+cp_plastic_j_kg_k = 2000.0
+cp_fluid_j_kg_k = 4180.0
+fluid_density_kg_m3 = 997.0
+cooling_time_s = 20.0
+part_mass_kg = 0.1
+room_temperature_c = 22.0
+mould_temperature_c = 40.0
+mesh_m = 0.008
+node_search_radius = 0.5
+
+[run]
+timeout_s = 3600   # maximum time of each Ansys stage (s)

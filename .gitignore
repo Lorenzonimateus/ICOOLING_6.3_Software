@@ -1,0 +1,23 @@
+# The shared repository holds only the software: the start window, the code,
+# the README and the materials database. Everything else stays on disk.
+/*
+!/.gitignore
+!/icooling.py
+!/README.md
+!/codigo/
+!/geometria/
+/geometria/*
+!/geometria/materiais/
+/geometria/materiais/*
+!/geometria/materiais/Acos_Simoldes.xml
+
+# Tests stay on disk, not in the shared repository
+/codigo/testes/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Word lock files
+~$*

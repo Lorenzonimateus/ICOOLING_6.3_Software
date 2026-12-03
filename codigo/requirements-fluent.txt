@@ -1,0 +1,3 @@
+# Fluent environment (.venv_fluent): route D, called by pyansys/run_thermal.py
+ansys-fluent-core==0.43.0
+numpy==2.5.4
