@@ -125,6 +125,17 @@ gráfica:
 Os desenhos usados são escritos em `simulacoes/<corrida>/` e
 `resultados/<corrida>/`.
 
+**Limitação desta versão.** A leitura dos circuitos a partir do CAD só foi
+validada em moldes de teste em que cada abertura é a ponta de uma furação na
+face exterior da placa. Num molde real, em que cada
+circuito é um sólido próprio e as aberturas estão nas ligações das mangueiras,
+fora da placa, as aberturas podem ser mal identificadas e os circuitos saem
+errados (troços partidos ou circuitos em falta) sem que a corrida pare. Em
+moldes reais, até haver uma versão validada, dê os desenhos dos circuitos
+(`.igs`) e confira os circuitos indicados no `run.log` e no `summary.md` antes
+de usar os resultados. A análise PyFluent com água precisa dos circuitos lidos
+do CAD e tem, por isso, a mesma limitação.
+
 ## Um molde novo
 
 Criar `geometria/<molde>/` com o CAD do molde (`.scdoc`, cores Simoldes nas
